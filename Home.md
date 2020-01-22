@@ -24,7 +24,7 @@ Following are the major Sections of the site:
 ## Driver installation guide
 Here's a **[Quick start guide](QuickStart)** with info on how to set up your environment to use the SUB2r camera. This is provided as a backup and generally should only be used if for some reason you cannot use the SUB2r software bundle.
 
-**ATTENTION Linux & Mac Users**: our software & drivers currently have **no** compatibility for linux or mac. Even using WINE ((linux)) provides no functionality to install or use our software. If you think you can create a linux or mac variant for our software and drivers, please contact us at [mailto:info@sub2r.com|info@sub2r.com] with the subject header
+**ATTENTION Linux & Mac Users**: our software & drivers currently have **no** compatibility for linux or mac. Even using WINE ((linux)) provides no functionality to install or use our software. If you think you can create a linux or mac variant for our software and drivers, please contact us at [info@sub2r.com](mailto:info@sub2r.com) with the subject header
 "Re: Porting to ''%Operating.System%''", where ''%Operating.System%'' denotes which operating system you'd like to code for.
 
 ## Trolls
